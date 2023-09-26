@@ -24,3 +24,7 @@ Our wiki provides comprehensive guides on how to get started with "League Of Lan
 
 - v1.0.0 - Low Priority Backports
 - v2.0.0 - Active Development
+
+## Disclaimer
+
+League Of Languages is an independent project and is not affiliated with or endorsed by Riot Games, Inc. League Of Legends and related trademarks are the property of Riot Games, Inc. Please be aware that the name "League Of Languages" is used solely for the purpose of describing the functionality of this script and does not imply any official association with Riot Games.
