@@ -1,4 +1,4 @@
-# Troubleshooting
+# Troubleshooting - v1.0.0
 
 Encountering issues while using "League Of Languages"? Don't worry; this troubleshooting guide is here to help you resolve common problems and get back to enjoying League of Legends in your preferred language.
 

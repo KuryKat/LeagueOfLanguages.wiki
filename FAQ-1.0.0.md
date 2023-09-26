@@ -1,4 +1,4 @@
-# Frequently Asked Questions (FAQ)
+# Frequently Asked Questions (FAQ) - v1.0.0
 
 Got questions about "League Of Languages"? Check out this FAQ for answers to some of the most common inquiries.
 

@@ -1,4 +1,4 @@
-# League Of Languages v1.0.0
+# League Of Languages - v1.0.0
 
 Welcome to the official wiki for "League Of Languages", a small yet powerful script designed to help League of Legends players change their in-game language effortlessly. Whether you're looking to explore the game's various language options, enhance your gaming experience, or simply have fun with friends from different regions, "League Of Languages" has got you covered.
 
