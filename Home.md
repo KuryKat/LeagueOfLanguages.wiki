@@ -24,6 +24,30 @@ We invite you to explore this wiki to learn how to use "League Of Languages" eff
 
 Happy gaming, and enjoy "League Of Languages"!
 
+## List of League of Legends Locales
+
+| Language              | Locale |
+|-----------------------|--------|
+| Chinese               | zh_CN  |
+| English Australian    | en_AU  |
+| English Great Britain | en_GB  |
+| English USA           | en_US  |
+| French                | fr_FR  |
+| German                | de_DE  |
+| Greek                 | el_GR  |
+| Hungarian             | hu_HU  |
+| Italian               | it_IT  |
+| Japanese              | ja_JP  |
+| Korean                | ko_KR  |
+| Polish                | pl_PL  |
+| Portuguese            | pt_BR  |
+| Romanian              | ro_RO  |
+| Russian               | ru_RU  |
+| Spanish Latin America | es_MX  |
+| Spanish Spain         | es_ES  |
+| Taiwanese             | zh_TW  |
+| Turkish               | tr_TR  |
+
 ## Disclaimer
 
 League Of Languages is an independent project and is not affiliated with or endorsed by Riot Games, Inc. League Of Legends and related trademarks are the property of Riot Games, Inc. Please be aware that the name "League Of Languages" is used solely for the purpose of describing the functionality of this script and does not imply any official association with Riot Games.
