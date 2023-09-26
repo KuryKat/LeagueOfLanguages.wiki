@@ -1,0 +1,1 @@
+**Still have questions about League of Languages? Ask them in the [Issues Tracker](https://github.com/KuryKat/LeagueOfLanguages/issues)! I will try to answer everyone as much as I can.**
