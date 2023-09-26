@@ -1,4 +1,4 @@
-# Troubleshooting
+# Troubleshooting - v2.0.0
 
 Encountering issues while using "League Of Languages"? Don't worry; this troubleshooting guide is here to help you resolve common problems and get back to enjoying League of Legends in your preferred language.
 
@@ -8,19 +8,19 @@ Encountering issues while using "League Of Languages"? Don't worry; this trouble
 
 **Possible Solutions:**
 
-1. **PowerShell Execution Policy:** Check your PowerShell execution policy. It should be set to allow script execution. You can change it using the following command:
+1. **PowerShell Execution Policy:** Before running "League Of Languages," ensure your PowerShell execution policy allows script execution. Follow these steps:
+
+   - Open a PowerShell window as an administrator.
+
+   - To set an exception for the "League Of Languages" script, use the following command, replacing `<PATH>` with the actual folder path where "LeagueOfLanguages.ps1" is located:
 
    ```powershell
-   Set-ExecutionPolicy -ExecutionPolicy Unrestricted -Scope CurrentUser
+   Set-ExecutionPolicy -ExecutionPolicy Bypass -File "<PATH>/LeagueOfLanguages.ps1"
    ```
 
-    **PLEASE CHANGE BACK AFTER USING THIS SCRIPT TO PREVENT *REAL* BAD SCRIPTS FROM BEING EXECUTED**
+   - Confirm the execution policy change when prompted.
 
-    ```powershell
-    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-    ```
-
-2. **Administrator Privileges:** Ensure that you are running PowerShell with administrator privileges. Right-click on "Windows PowerShell" and select "Run as administrator."
+2. **Administrator Privileges:** Ensure that you are running PowerShell with administrator privileges. Right-click on "Windows PowerShell" and select "Run as administrator".
 
 3. **Script File Path:** Double-check that you are running the script from the correct file path and that the file name is spelled correctly.
 
@@ -36,7 +36,9 @@ Encountering issues while using "League Of Languages"? Don't worry; this trouble
 
 2. **Script Output:** Review the script's output messages, and the log, for any indications of issues during shortcut creation.
 
-3. **Desktop Path:** Ensure that your desktop path is correctly configured in the script's variables. The default is `$HOME/Desktop` that is normally `C:/Users/<Your_Username>/Desktop`.
+3. **Desktop Path:** Ensure that your Desktop Path is correctly configured in the script's variables. The default is `$HOME/Desktop`, which is normally `C:/Users/<Your_Username>/Desktop`.
+
+4. **League Client Path:** Ensure that your League Client path is correctly configured in the script's variables. The default is `C:/Riot Games/League of Legends/LeagueClient.exe`, which is the default installation folder for League Of Legends.
 
 ## Issue: Game Language Doesn't Change
 
@@ -44,11 +46,11 @@ Encountering issues while using "League Of Languages"? Don't worry; this trouble
 
 **Possible Solutions:**
 
-1. **Locale Code:** Verify that you have entered the correct locale code in the `$LOCALE` variable. Check the [Locale List](https://rentry.co/league_locales) for valid codes.
+1. **Choose Language:** Ensure you selected the desired language from the script's menu during execution. Double-check your language selection to confirm it matches your preference.
 
 2. **Restart League Client:** Close and restart the League of Legends client after running the script to apply the language change.
 
-3. **Client Location:** Ensure that the League of Legends client is installed in the specified location (`$LEAGUE_CLIENT_LOCATION`) as per the script's configuration.
+3. **Client Location:** Confirm that the League of Legends client is installed in the specified location (`$LEAGUE_CLIENT_LOCATION`) as per the script's configuration. If you changed the game's installation path, make sure to update this location in the script.
 
 4. **Firewall or Antivirus:** Check if any firewall or antivirus software is blocking the script or the League of Legends client from making changes.
 

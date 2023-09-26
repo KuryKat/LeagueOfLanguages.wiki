@@ -1,4 +1,4 @@
-# Getting Started with League Of Languages
+# Getting Started with League Of Languages - v2.0.0
 
 Welcome to the "Getting Started" guide for "League Of Languages". This guide will walk you through the process of setting up and using the script to customize the language settings of your League of Legends client. Whether you're a new user or an experienced player looking to change your in-game language, this guide has you covered.
 
