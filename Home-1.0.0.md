@@ -51,4 +51,3 @@ Happy gaming, and enjoy "League Of Languages"!
 ## Disclaimer
 
 League Of Languages is an independent project and is not affiliated with or endorsed by Riot Games, Inc. League Of Legends and related trademarks are the property of Riot Games, Inc. Please be aware that the name "League Of Languages" is used solely for the purpose of describing the functionality of this script and does not imply any official association with Riot Games.
-
