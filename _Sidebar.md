@@ -13,4 +13,4 @@
 - [[FAQ|FAQ-2.0.0]]
 - [[Getting Started|Getting-Started-2.0.0]]
 - [[Troubleshooting|Troubleshooting-2.0.0]]
-- [[Script Configuration Variables|Script-Configuration-Variables-2.0.0.md]]
+- [[Script Configuration Variables|Script-Configuration-Variables-2.0.0]]
