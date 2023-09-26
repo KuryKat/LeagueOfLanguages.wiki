@@ -18,7 +18,7 @@ Welcome to the official wiki for "League Of Languages", a small yet powerful scr
 
 ## Getting Started
 
-Ready to get started with "League Of Languages"? Our comprehensive wiki provides [[step-by-step instructions|Getting Started]], configuration details, [[troubleshooting]] tips, [[FAQ]], and more. Whether you're a beginner or an advanced user, you'll find the information you need to make the most of this script.
+Ready to get started with "League Of Languages"? Our comprehensive wiki provides [[step-by-step instructions|Getting-Started-1.0.0]], configuration details, [[troubleshooting|Troubleshooting-1.0.0]] tips, [[FAQ|FAQ-1.0.0]], and more. Whether you're a beginner or an advanced user, you'll find the information you need to make the most of this script.
 
 We invite you to explore this wiki to learn how to use "League Of Languages" effectively and to stay informed about updates, best practices, and additional resources.
 

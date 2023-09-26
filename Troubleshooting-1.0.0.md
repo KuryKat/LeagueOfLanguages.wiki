@@ -62,7 +62,7 @@ Encountering issues while using "League Of Languages"? Don't worry; this trouble
 
 2. **Contributions:** If you are interested in extending compatibility to other operating systems, consider contributing to the project. We welcome contributions from the community to enhance compatibility.
 
-If you encounter issues that are not covered here or need further assistance, feel free to reach out to the project's community in the [Issues Section](https://github.com/KuryKat/LeagueOfLanguages/issues) or check the [[FAQ]] section of this wiki.
+If you encounter issues that are not covered here or need further assistance, feel free to reach out to the project's community in the [Issues Section](https://github.com/KuryKat/LeagueOfLanguages/issues) or check the [[FAQ|FAQ-1.0.0]] section of this wiki.
 
 Remember that troubleshooting may require technical knowledge, and if you're unsure about any steps, seek assistance from experienced users or professionals.
 

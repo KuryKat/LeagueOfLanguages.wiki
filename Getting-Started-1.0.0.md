@@ -66,11 +66,11 @@ Now that you've successfully configured and run the script, you're ready to play
 
 ## Troubleshooting
 
-If you encounter any issues during the installation or language change process, refer to the [[Troubleshooting]] section of this wiki for common solutions and tips.
+If you encounter any issues during the installation or language change process, refer to the [[Troubleshooting|Troubleshooting-1.0.0]] section of this wiki for common solutions and tips.
 
 Congratulations! You've successfully set up "League Of Languages" and are now ready to experience League of Legends in your preferred language.
 
-If you have any questions or need further assistance, don't hesitate to reach out or consult the [[FAQ]] section of this wiki.
+If you have any questions or need further assistance, don't hesitate to reach out or consult the [[FAQ|FAQ-1.0.0]] section of this wiki.
 
 Happy gaming!
 

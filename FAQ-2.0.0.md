@@ -4,11 +4,11 @@ Got questions about "League Of Languages"? Check out this FAQ for answers to som
 
 ## Q1. What is "League Of Languages"?
 
-"League Of Languages" is a script that allows you to change the language of your League of Legends client easily. Whether you want to play the game in a different language or customize your gaming experience, this script simplifies the process.
+"League Of Languages" is a script that simplifies changing the language of your League of Legends client. Whether you want to play the game in a different language or try out several languages and hear all different voice-lines, this script makes it easy.
 
 ## Q2. Is "League Of Languages" safe to use?
 
-Yes, "League Of Languages" is safe to use. It's an open-source script developed by the community and does not involve any modifications to the game's core files. However, always download the script from the official [GitHub repository](https://github.com/KuryKat/LeagueOfLanguages) to ensure you have the latest and trusted version.
+Yes, "League Of Languages" is safe to use. It's an open-source script developed by the community and does not involve any modifications to the game's core files. Always download the script from the official [GitHub repository](https://github.com/KuryKat/LeagueOfLanguages) to ensure you have the latest and trusted version.
 
 ## Q3. Which operating systems are supported?
 
@@ -16,15 +16,15 @@ As of now, "League Of Languages" primarily supports Windows machines. Compatibil
 
 ## Q4. How do I use "League Of Languages"?
 
-Refer to the [[Getting Started]] guide in this wiki for step-by-step instructions on setting up and using the script. It's a straightforward process that allows you to customize your League of Legends language settings.
+Using "League Of Languages" is incredibly simple. Just run the script, choose your preferred language from the menu, and you're done. Refer to the [[Getting Started|Getting-Started-2.0.0]] guide in this wiki for a step-by-step walkthrough.
 
 ## Q5. Can I switch back to my original language after using the script?
 
-Yes, you can switch back to your original language after using the script. Refer to the [[Getting Started]] guide for instructions on how to do this. Just do the same thing that you'd do when changing to a different language, but with your language's [locale code](https://rentry.co/league_locales). It's essential to switch back if you want to play the game in your preferred language.
+Absolutely! You can easily switch back to your original language after using the script. Refer to the [[Getting Started|Getting-Started-2.0.0]] guide for instructions on how to do this. It's essential to switch back if you want to play the game in your preferred language.
 
 ## Q6. I'm encountering an issue not covered in the troubleshooting guide. What should I do?
 
-If you encounter an issue that is not covered in the troubleshooting guide, you can reach out to the project's community for assistance. Visit the [Issues Section](https://github.com/KuryKat/LeagueOfLanguages/issues) on the GitHub repository and create a new issue describing your problem. Community members and developers can provide help and solutions.
+If you encounter an issue not covered in the troubleshooting guide, reach out to the project's community for assistance. Visit the [Issues Section](https://github.com/KuryKat/LeagueOfLanguages/issues) on the GitHub repository and create a new issue describing your problem. Community members and developers can provide help and solutions.
 
 ## Q7. Can I contribute to the project?
 
@@ -32,11 +32,11 @@ Absolutely! "League Of Languages" is an open-source project, and contributions a
 
 ## Q8. Is there a licensing fee for using "League Of Languages"?
 
-No, there is no licensing fee for using "League Of Languages." It's released under the GPLv3 License, which allows you to use, modify, and distribute the script freely. However, please review the [LICENSE](../blob/master/LICENSE) file in the repository for specific license details, such as Conditions and Limitations.
+No, there is no licensing fee for using "League Of Languages." It's released under the GPLv3 License, which allows you to use, modify, and distribute the script freely. Please review the [LICENSE](../blob/master/LICENSE) file in the repository for specific license details, such as Conditions and Limitations.
 
 ## Q9. How often should I check for updates?
 
-It's a good practice to check for updates regularly, especially if you encounter issues or want to benefit from the latest features and improvements. Visit the [GitHub repository](https://github.com/KuryKat/LeagueOfLanguages) to see if there are any new releases or updates available.
+Regularly checking for updates is a good practice, especially if you encounter issues or want to benefit from the latest features and improvements. Visit the [GitHub repository](https://github.com/KuryKat/LeagueOfLanguages) to see if there are any new releases or updates available.
 
 ## Q10. Is there a user community or forum for discussing "League Of Languages"?
 
@@ -44,7 +44,7 @@ While there may not be an official forum, you can engage with the project's comm
 
 ## Developer's Social Profiles
 
-You may follow the Developer on these socials if you want to interact directly:
+You can follow the Developer on these social platforms if you want to interact directly:
 
 [![GitHub Badge](https://img.shields.io/badge/-Follow%20On%20GitHub!-8b0000?style=flat-square&labelColor=8b0000&logo=github&logoColor=white)](https://github.com/KuryKat)
 [![Twitter Badge](https://img.shields.io/badge/-@KuryKat-8b0000?style=flat-square&labelColor=8b0000&logo=twitter&logoColor=white&link=https://twitter.com/intent/follow?screen_name=KuryKat)](https://twitter.com/intent/follow?screen_name=KuryKat)

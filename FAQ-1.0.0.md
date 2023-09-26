@@ -16,11 +16,11 @@ As of now, "League Of Languages" primarily supports Windows machines. Compatibil
 
 ## Q4. How do I use "League Of Languages"?
 
-Refer to the [[Getting Started]] guide in this wiki for step-by-step instructions on setting up and using the script. It's a straightforward process that allows you to customize your League of Legends language settings.
+Refer to the [[Getting Started|Getting-Started-1.0.0]] guide in this wiki for step-by-step instructions on setting up and using the script. It's a straightforward process that allows you to customize your League of Legends language settings.
 
 ## Q5. Can I switch back to my original language after using the script?
 
-Yes, you can switch back to your original language after using the script. Refer to the [[Getting Started]] guide for instructions on how to do this. Just do the same thing that you'd do when changing to a different language, but with your language's [locale code](https://rentry.co/league_locales). It's essential to switch back if you want to play the game in your preferred language.
+Yes, you can switch back to your original language after using the script. Refer to the [[Getting Started|Getting-Started-1.0.0]] guide for instructions on how to do this. Just do the same thing that you'd do when changing to a different language, but with your language's [locale code](https://rentry.co/league_locales). It's essential to switch back if you want to play the game in your preferred language.
 
 ## Q6. I'm encountering an issue not covered in the troubleshooting guide. What should I do?
 
