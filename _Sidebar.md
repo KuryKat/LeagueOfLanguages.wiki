@@ -1,7 +1,5 @@
 # [League Of Languages](Home)
 
-[[Home]]
-
 ## [v1.0.0](Home-1.0.0)
 
 - [[Home|Home-1.0.0]]
