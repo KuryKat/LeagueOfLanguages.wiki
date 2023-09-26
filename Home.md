@@ -19,3 +19,8 @@ Our wiki provides comprehensive guides on how to get started with "League Of Lan
 - To start using the script, see the sections for
   - [[v1.0.0|Home-1.0.0]]
   - [[v2.0.0|Home-2.0.0]]
+
+## Support Status
+
+- v1.0.0 - Low Priority Backports
+- v2.0.0 - Active Development
