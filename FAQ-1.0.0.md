@@ -51,7 +51,7 @@ You may follow the Developer on these socials if you want to interact directly:
 [![Instagram Badge](https://img.shields.io/badge/-@KuryKat-8b0000?style=flat-square&labelColor=8b0000&logo=instagram&logoColor=white&link=https://instagram.com/KuryKat)](https://instagram.com/KuryKat)
 [![Discord Badge](https://img.shields.io/badge/-@KuryKat-8b0000?style=flat-square&labelColor=8b0000&logo=discord&logoColor=white)](https://discord.com/users/367425061122211843)
 
-## Thank You for using League Of Languages!
+## Thank You for using League Of Languages
 
 If you have more questions or need assistance, feel free to reach out to the community or refer to the documentation in this wiki.
 
