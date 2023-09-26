@@ -16,7 +16,7 @@ Welcome to the official wiki for "League Of Languages", a small yet powerful scr
 
 - **Open Source:** This project is open source, and we welcome contributions from the community. If you have ideas for improvements or new features, don't hesitate to get involved.
 
-## Getting Started
+## [[Getting Started]]
 
 Ready to get started with "League Of Languages"? Our comprehensive wiki provides step-by-step instructions, configuration details, troubleshooting tips, and more. Whether you're a beginner or an advanced user, you'll find the information you need to make the most of this script.
 
