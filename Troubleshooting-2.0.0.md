@@ -38,7 +38,11 @@ Encountering issues while using "League Of Languages"? Don't worry; this trouble
 
 3. **Desktop Path:** Ensure that your Desktop Path is correctly configured in the script's variables. The default is `$HOME/Desktop`, which is normally `C:/Users/<Your_Username>/Desktop`.
 
+   <Sup>Refer to [[Script Configuration Variables|Script-Configuration-Variables-2.0.0]] for more information</Sup>
+
 4. **League Client Path:** Ensure that your League Client path is correctly configured in the script's variables. The default is `C:/Riot Games/League of Legends/LeagueClient.exe`, which is the default installation folder for League Of Legends.
+
+   <Sup>Refer to [[Script Configuration Variables|Script-Configuration-Variables-2.0.0]] for more information</Sup>
 
 ## Issue: Game Language Doesn't Change
 
