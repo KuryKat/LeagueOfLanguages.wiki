@@ -15,7 +15,7 @@ Encountering issues while using "League Of Languages"? Don't worry; this trouble
    - To set an exception for the "League Of Languages" script, use the following command, replacing `<PATH>` with the actual folder path where "LeagueOfLanguages.ps1" is located:
 
    ```powershell
-   Set-ExecutionPolicy -ExecutionPolicy Bypass -File "<PATH>/LeagueOfLanguages.ps1"
+   powershell -ExecutionPolicy Bypass -File "<PATH>/LeagueOfLanguages.ps1"
    ```
 
    - Confirm the execution policy change when prompted.
